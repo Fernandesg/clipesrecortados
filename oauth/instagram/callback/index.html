@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Voltando para o app…</title>
+<link rel="stylesheet" href="../../../estilo.css">
+</head>
+<body><main>
+<p>Voltando para o app…</p>
+<script>
+// The platform sends you here after you sign in; this page only passes what it sent back to the app running on
+// your own computer. Nothing is stored or sent anywhere else.
+location.replace("https://localhost:8765/oauth/instagram/callback" + location.search);
+</script>
+</main></body>
+</html>
